@@ -1,11 +1,11 @@
 <div align="center">
 
   <!-- Dynamic Header Wave -->
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,25,35&height=220&section=header&text=Mohamed%20Sallam&fontSize=42&fontColor=ffffff&animation=fadeIn&subtext=Junior%20Flutter%20Developer%20%7C%20Mobile%20Software%20Engineer&subfontSize=18&subfontColor=90cdf4" alt="Header Banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0D9488&height=220&section=header&text=Mohamed%20Essam%20Sallam&fontSize=40&fontColor=ffffff&animation=fadeIn&subtext=Cross-Platform%20Software%20Engineer%20%7C%20Flutter%2C%20Desktop%20%26%20FinTech%20Systems&subfontSize=17&subfontColor=93C5FD" alt="Header Banner" />
 
-  <!-- URL-Safe Typing SVG Animation -->
+  <!-- Typing SVG Animation -->
   <a href="https://mohamedsallam4.github.io/Mohamed-Sallam-Portfolio/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&height=45&lines=Junior+Flutter+Developer;Clean+Architecture+--+BLoC+--+Firebase;High-Honors+CS+Graduate+(GPA+3.97);Ex-Microsoft+Flutter+Community+Leader;Building+Clean,+Responsive+Mobile+Apps" alt="Typing Animation" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&height=45&lines=Flutter+Mobile%2C+Web+%26+Windows+Desktop+Engineer;High-Honors+CS+Graduate+(GPA+3.97+%7C+Ranked+2nd);Enterprise+Systems+%E2%80%A2+FinTech+POS+%E2%80%A2+Native+C%2B%2B+Win32;Clean+Architecture+%E2%80%A2+Supabase+%E2%80%A2+Firebase+%E2%80%A2+CI%2FCD;Ex-Microsoft+Flutter+Community+Leader+%26+Instructor" alt="Typing Animation" />
   </a>
 
   <br/><br/>
@@ -13,16 +13,27 @@
   <!-- Interactive Quick-Action Badges -->
   <p align="center">
     <a href="https://mohamedsallam4.github.io/Mohamed-Sallam-Portfolio/" target="_blank">
-      <img src="https://img.shields.io/badge/🌐_Live_Portfolio-02569B?style=for-the-badge&logoColor=white" alt="Portfolio" />
+      <img src="https://img.shields.io/badge/🌐_Live_Portfolio-0F172A?style=for-the-badge&logoColor=white" alt="Portfolio" />
     </a>
     <a href="https://drive.google.com/file/d/1RF-98MnYongKcCU8zt0siFL70XlGyYJh/view?usp=sharing" target="_blank">
-      <img src="https://img.shields.io/badge/📄_Updated_CV-D14836?style=for-the-badge&logoColor=white" alt="CV" />
+      <img src="https://img.shields.io/badge/📄_Download_CV-1E3A8A?style=for-the-badge&logoColor=white" alt="CV" />
     </a>
     <a href="https://linkedin.com/in/mohamedsallam4" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
     <a href="mailto:mohamedsallam20045@gmail.com">
-      <img src="https://img.shields.io/badge/Get_In_Touch-25D366?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+      <img src="https://img.shields.io/badge/Contact_Me-059669?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    </a>
+  </p>
+
+  <!-- Language Toggle -->
+  <p align="center">
+    <a href="#-english-profile">
+      <img src="https://img.shields.io/badge/Language-English_(Default)-1E3A8A?style=flat-square" alt="English" />
+    </a>
+    &nbsp;
+    <a href="#-النسخة-العربية-arabic-overview">
+      <img src="https://img.shields.io/badge/اللغة-العربية_(Arabic)-0D9488?style=flat-square" alt="Arabic" />
     </a>
   </p>
 
@@ -30,91 +41,101 @@
 
 ---
 
-### 👨‍💻 Professional Summary
+<div id="-english-profile">
 
-- 🎓 **Academic Excellence:** Graduated **Ranked 2nd in Class** with **High Honors (GPA: 3.97)** in Computer Science & Information Technology[cite: 1].
-- 📱 **Mobile Specialization:** Passionate **Junior Flutter Developer** dedicated to building maintainable, cross-platform Android & iOS applications using **Dart** and **Clean Architecture**[cite: 1].
-- 🏛️ **Architecture & State Management:** Solid practical foundation in **BLoC**, **Provider**, **SOLID Principles**, MVVM, and offline-first data caching[cite: 1].
-- 👥 **Leadership & Community:** Former **Microsoft Flutter Community Leader** at Obour University and Technical Instructor at Creative Learning Center[cite: 1].
-- ⚡ **Full Lifecycle Experience:** Hands-on experience across requirements analysis, UI prototyping, RESTful API/Firebase integrations, local storage, and app release workflows[cite: 1].
+### 👨‍💻 Executive Summary
+
+- 🎓 **Academic Distinction:** Graduated **Ranked 2nd in Class** with **High Honors (GPA: 3.97 / 4.00)** in Computer Science & Information Technology.
+- 💻 **Cross-Platform Engineering:** Specialized in architecting production-grade **Mobile (Android/iOS)**, **Web**, and **Windows Desktop** applications using **Flutter**, **Dart**, and **Native C++ (Win32 API)**.
+- 🏛️ **Enterprise & FinTech Systems:** Proven track record building mission-critical university examination engines, multi-stream retail POS & FinTech ecosystems, hardware-locked SaaS licensing, and real-time cloud architectures.
+- 🔐 **Security & Architecture:** Deep hands-on application of **Clean Architecture**, **SOLID Principles**, **BLoC/Provider**, **RBAC**, **SHA-256 Cryptography**, and offline-first **SQLite FFI / Hive** persistence.
+- 🌍 **International & Leadership Experience:** Former Remote Mobile Intern at **ORI Company (Switzerland)**, **Microsoft Flutter Community Leader**, **GDG Co-Leader**, and Technical Instructor.
 
 ---
 
-### 🛠️ Technical Skills & Tooling
+### 🛠️ Technical Stack & Engineering Tooling
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,cpp,py,nodejs,postgres,mongodb,mysql,sqlite,firebase,git,github,postman,figma" alt="Tech Stack Icons" />
+  <img src="https://skillicons.dev/icons?i=flutter,dart,cpp,kotlin,py,java,supabase,firebase,postgres,sqlite,nodejs,git,github,githubactions,figma" alt="Tech Stack Icons" />
 </div>
 
 <br/>
 
-| Technical Domain | Technologies, Frameworks & Tooling |
+| Engineering Domain | Technologies, Frameworks & Protocols |
 | :--- | :--- |
-| **Mobile Development** | Flutter, Dart, BLoC, Provider, Hive, SQLite, Push Notifications (FCM), Stripe[cite: 1] |
-| **Software Engineering** | Clean Architecture (Domain, Data, Presentation), SOLID Principles, MVVM, OOP, Design Patterns[cite: 1] |
-| **Backend & Cloud Services**| Firebase (Firestore, Auth, Functions, Storage), Node.js, PostgreSQL, MongoDB, Socket.io, RESTful APIs[cite: 1] |
-| **Programming Languages** | Dart, Kotlin, C++, Python, C, Java, OpenGL[cite: 1] |
-| **Tools & Environments** | Git, GitHub, GitLab CI/CD, Gradle, Postman, Swagger, Android Studio, VS Code, Figma[cite: 1] |
+| **Cross-Platform & Desktop** | `Flutter (Mobile, Web, Windows Desktop)`, `Dart 3`, `Native C++ (Win32 API / MethodChannels)`, `FFmpeg` |
+| **State & Architecture** | `Clean Architecture`, `SOLID Principles`, `MVVM`, `BLoC / Cubit`, `Provider`, `Design Patterns` |
+| **Backend, Cloud & DB** | `Supabase (Realtime, Auth, Storage, PostgreSQL)`, `Firebase (Firestore, Auth, FCM)`, `SQLite FFI`, `Hive`, `REST APIs` |
+| **Security & SaaS** | `SHA-256 Hashing`, `Role-Based Access Control (RBAC)`, `Hardware UUID Licensing`, `OAuth 2.0` |
+| **Languages & DevOps** | `Dart`, `C++`, `Python`, `Kotlin`, `Java`, `Git`, `GitHub Actions (CI/CD)`, `Vercel`, `Postman`, `Figma` |
 
 ---
 
-### 🌟 Flagship & Production Applications
+### 🏆 Enterprise & Flagship Production Systems
 
-| Project | Description | Tech Stack | Link |
+| System | Engineering Scope & Key Capabilities | Tech Stack | Access |
 | :--- | :--- | :--- | :---: |
-| **Tele-Care** | Telepsychiatry healthcare platform providing virtual consultations, real-time video sessions, appointment scheduling, and AI chatbot support[cite: 1, 14]. | `Flutter` `Dart` `WebRTC` `Firebase` `BLoC` | [Repository](https://github.com/mohamedsallam4/Tele-Care) |
-| **UNI Guide (Gam3ty)** | AI-driven university matchmaking platform that evaluates GPA, budget, and location to recommend academic paths and campus housing[cite: 1]. *(Graduation Project Lead)*[cite: 1] | `Flutter` `Firebase` `BLoC` `Stripe` `NLP` | [Repository](https://github.com/mohamedsallam4/Uni_Guide) |
-| **Score_Up (El-Doc Store)** | Academic management portal automating university registration, GPA calculation, course tracking, and advising workflows[cite: 14]. | `Flutter` `Dart` `Firebase` `Clean Architecture` | [Repository](https://github.com/mohamedsallam4/El-Doc-Store) |
-| **Propo Shop (Propy)** | Modern e-commerce application designed for consumer electronics featuring reactive state management, clean architecture, and instant search[cite: 1, 15]. | `Flutter` `Node.js` `Socket.io` `BLoC` `Firebase` | [Repository](https://github.com/mohamedsallam4/propy) |
+| **🎓 Arish Control System** | Enterprise academic examination & credit-hour management platform engineered for the **Faculty of Computers & Information, Arish University**. Features an $O(1)$ memoized `4.0` GPA engine, automated mercy rules, blind secret-number coding, `RBAC` + `SHA-256` security, Supabase Realtime sync, Google Drive OAuth backups, and **14 official QR-verified reports (PDF/Word/Live Excel)**. | `Flutter Desktop` `Supabase` `Google Drive API` `SHA-256` `Excel/PDF` | [Repository](https://github.com/mohamedsallam4/Arish-Control) |
+| **💳 Cashawy Pro** | Integrated Supermarket POS & FinTech management ecosystem unifying weighted barcode checkout, Egyptian E-Wallets & **InstaPay** limit tracking, **Fawry/Aman** terminals, Android **Smart SMS/IPN Radar** with anti-duplicate matching, safe USSD execution, blind Z-Reports, and **Motherboard UUID Hardware SaaS Licensing**. | `Flutter` `SQLite FFI` `Firestore` `USSD / SMS Radar` `HWID Lock` | [Repository](https://github.com/mohamedsallam4/Cashawy) |
+| **🎥 Vortex Capture Studio** | High-performance Windows desktop screen, webcam, and multi-track audio recording studio. Combines hardware-accelerated **FFmpeg** encoding (`NVENC`/`QSV`/`HEVC`), real-time audio DSP filters, and a custom **Native C++ Win32 API** floating HUD (`WDA_EXCLUDEFROMCAPTURE`) invisible in recordings. | `Flutter Windows` `C++ Win32 API` `FFmpeg` `GitHub Actions` | [Repository](https://github.com/mohamedsallam4/Vortex-Capture-Studio) |
+| **🏛️ ScoreUp Academic Suite** | Real-time university advising & credit-hour registration ecosystem enforcing GPA load bylaws (`21 hrs` vs `12 hrs` probation), dynamic tuition calculation, multi-gateway fee clearance, live student-advisor chat, CSV bulk onboarding, and **RTL Arabic PDF receipts**. | `Flutter` `Firebase Firestore` `BLoC` `RTL PDF` `CSV` | `Private Repo` |
+| **👟 EL DOC Sneakers Atelier** | Full-stack luxury e-commerce web storefront & executive admin suite deployed in production. Features live `USD/EGP` currency conversion, persistent bag/wishlist, dynamic promo code engine, automated **PDF invoices**, instant WhatsApp order dispatch, and real-time order tracking. | `Flutter Web` `Supabase` `PostgreSQL` `PDF Engine` `Vercel` | [Live Demo](https://eldoc-store.vercel.app) • [Repo](https://github.com/mohamedsallam4/El-Doc-Store) |
+| **🧭 UNI Guide (Graduation Lead)** | AI-assisted university matchmaking & student guidance platform evaluating GPA, skills, and budget to recommend optimal faculties, student housing, and campus transit. *(Led multi-role team as Project Leader)*. | `Flutter` `Web` `AI Recommendation` `Firebase` | [Repository](https://github.com/mohamedsallam4/Uni_Guide) |
 
 ---
 
-### 🚀 Mobile Services & Consumer Apps
+### 📱 Healthcare, Consumer & Civic Applications
 
 | Project | Description | Tech Stack | Link |
 | :--- | :--- | :--- | :---: |
-| **Turbo App** | High-performance mobile client optimized for rapid responsiveness, smooth animations, and modular architecture[cite: 15]. | `Flutter` `Dart` `State Management` `REST APIs` | [Repository](https://github.com/mohamedsallam4/turbo_app) |
-| **Watchawy** | Video streaming and entertainment mobile app offering smooth media playback and responsive layouts[cite: 16]. | `Flutter` `Dart` `Video Player` `Responsive UI` | [Repository](https://github.com/mohamedsallam4/Watchawy) |
-| **Carmouz Café** | Coffee shop application supporting customized ordering, instant menu search, push notifications, and local offline caching[cite: 1, 15]. | `Flutter` `Hive` `Provider` `FCM` `Node.js` | [Repository](https://github.com/mohamedsallam4/Carmouz_Cafa) |
-| **Alastora Streaming** | Streaming platform delivering live broadcast channels, match schedules, and categorized video feeds with optimized buffer management[cite: 1]. | `Flutter` `Flutter Web` `Node.js` `BLoC` `Firebase` | [Repository](https://github.com/mohamedsallam4/termux/tree/main/alastora) |
+| **🩺 Tele-Care** | Telepsychiatry virtual clinic mobile app supporting live video consultations, appointment booking, and an interactive AI chatbot. | `Flutter` `Dart` `Video Calls` `Firebase` `BLoC` | [Repository](https://github.com/mohamedsallam4/Tele-Care) |
+| **🛒 Propo Shop** | Cross-platform electronics e-commerce application built with Clean Architecture, reactive state management, and instant product search. | `Flutter` `Clean Architecture` `BLoC` `REST APIs` | [Repository](https://github.com/mohamedsallam4/propy) |
+| **🏛️ Sharqia Gov Portal** | Citizen-facing public services mobile application providing secure, streamlined access to essential regional government services. | `Flutter` `Dart` `REST APIs` `FCM` `Clean Architecture` | [Repository](https://github.com/mohamedsallam4/sharqia) |
+| **☕ Carmouz Café** | Smart food & beverage ordering app featuring dynamic menu customization, offline-first local caching via Hive, and FCM push alerts. | `Flutter` `Hive` `Provider` `FCM` | [Repository](https://github.com/mohamedsallam4/Carmouz_Cafa) |
+| **⚡ Turbo & Watchawy** | High-responsiveness mobile service and media streaming clients engineered with modular UI components and smooth playback. | `Flutter` `Dart` `REST APIs` `Video Player` | [Turbo](https://github.com/mohamedsallam4/turbo_app) • [Watchawy](https://github.com/mohamedsallam4/Watchawy) |
+| **📚 College Master & Utilities** | Academic schedule/grade organizer, 2D game engine prototypes (`Flutter Flame` / `PyGame`), and REST API explorers. | `Flutter` `Flutter Flame` `Python` `BLoC` | [College Master](https://github.com/mohamedsallam4/termux/tree/main/College%20master) • [Explore](https://github.com/mohamedsallam4/Rick_and_morty) |
 
 ---
 
-### 🏛️ Civic, Educational & Utility Systems
+### 🏅 Leadership & Certifications
 
-| Project | Description | Tech Stack | Link |
-| :--- | :--- | :--- | :---: |
-| **Sharqia Gov App** | Civic service application facilitating secure citizen access to essential regional public services with intuitive navigation[cite: 1, 16]. | `Flutter` `Dart` `REST APIs` `Clean Architecture` `FCM` | [Repository](https://github.com/mohamedsallam4/sharqia) |
-| **College Master** | Academic organizer helping university students manage course schedules, track assignment deadlines, and monitor grades[cite: 1]. | `Flutter` `Flutter Web` `BLoC` `Firebase` | [Repository](https://github.com/mohamedsallam4/termux/tree/main/College%20master) |
-| **Rick & Morty Explorer** | Clean consumer client consuming the Rick and Morty REST API with pagination, character filtering, and offline caching[cite: 1, 15]. | `Flutter` `BLoC` `Hive` `REST APIs` `Provider` | [Repository](https://github.com/mohamedsallam4/Rick_and_morty) |
-| **E-Commerce Engine** | Core architectural prototype for shopping workflows, cart management, and state handling built with clean software design[cite: 16]. | `Flutter` `C++` `Clean Architecture` `OOP` | [Repository](https://github.com/mohamedsallam4/ecommerce) |
-
----
-
-### 🎮 Game Development & Analytics Suite
-
-| Project | Description | Tech Stack | Link |
-| :--- | :--- | :--- | :---: |
-| **Mario 2D Game Engine** | Retro platformer featuring collision mechanics, coin scoring systems, jump physics, and level progression[cite: 1]. | `Flutter Flame` `PyGame` `Python` `Unity Engine` | [Repository](https://github.com/mohamedsallam4/termux/tree/main/Mario%20Game%20with%20python%20pygame) |
-| **Executive Analytics** | Cross-platform dashboards providing real-time data visualization, KPI metric tracking, and exportable business reports[cite: 1]. | `Flutter` `Flutter Web` `BLoC` `Firebase` | [Repository](https://github.com/mohamedsallam4/termux) |
-| **Termux Utilities Suite** | Automation scripts, environment configurations, and tools developed for cross-platform workflow experiments[cite: 16]. | `Dart` `Shell Scripting` `Linux Environment` | [Repository](https://github.com/mohamedsallam4/termux) |
+- **Microsoft Flutter Community Leader** — Obour University *(2024 – 2026)*
+- **Google Developer Groups (GDG) Co-Leader** — Obour University *(2023)*
+- **Remote Mobile Development Intern** — ORI Company, Switzerland *(Jan 2023 – May 2023)*
+- **Intensive National Tracks:** Digital Egypt Pioneers Initiative (**DEPI**), National Telecommunication Institute (**NTI**), Information Technology Institute (**ITI**), and **MTI**.
 
 ---
 
 ### 📊 GitHub Analytics & Activity
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=mohamedsallam4&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true&hide=issues,prs" alt="Mohamed Sallam Stats" />
+  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=mohamedsallam4&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true&hide=issues,prs" alt="Mohamed Sallam Stats" />
   &nbsp;&nbsp;
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamedsallam4&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamedsallam4&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=mohamedsallam4&theme=tokyonight&hide_border=true" alt="GitHub Streak Stats" />
 </p>
 
+</div>
+
+---
+
+<div dir="rtl" align="right" id="-النسخة-العربية-arabic-overview">
+
+### 🇪🇬 نبذة مختصرة (Arabic Overview)
+
+- **المؤهل العلمي:** خريج علوم الحاسب وتكنولوجيا المعلومات بتقدير **امتياز مع مرتبة الشرف (GPA 3.97)** وترتيب **الثاني على الدفعة**.
+- **التخصص التقني:** مهندس برمجيات متخصص في تطوير تطبيقات الهواتف الذكية (**Android / iOS**)، وتطبيقات الويب (**Flutter Web**)، وبرامج سطح المكتب (**Windows Desktop + Native C++ Win32 API**).
+- **أبرز الأنظمة المطورة:** منظومة كنترول الساعات المعتمدة لكلية الحاسبات والمعلومات بجامعة العريش (`Arish Control`)، منظومة نقاط البيع والمحافظ الإلكترونية وإنستاباي (`Cashawy Pro`)، استوديو تسجيل الشاشة والصوت الاحترافي (`Vortex Capture Studio`)، نظام الإرشاد الأكاديمي (`ScoreUp`)، ومتجر (`EL DOC Store`).
+
+</div>
+
 ---
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=mohamedsallam4&label=Profile%20Views&color=38BDF8&style=flat-square" alt="Visitors Count" />
+  <img src="https://komarev.com/ghpvc/?username=mohamedsallam4&label=Profile%20Views&color=0D9488&style=for-the-badge" alt="Visitors Count" />
+  <br/><br/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0D9488&height=90&section=footer" alt="Footer Wave" />
 </div>
